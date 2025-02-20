@@ -97,7 +97,7 @@ Then, ask follow-up questions about the result.
 ## **Settings Recommendations**  
 DeepSeek performs best when working with different models for different tasks.  
 
-We strongly recommend paying close attention to the `config/settings.py` file, as it plays a crucial role in DeepShellâ€™s performance.  
+We strongly recommend paying close attention to the `config/settings.py` file, as it plays a crucial role in DeepShell's performance.  
 
 For **Shell Mode** and potentially **Code Mode**, we suggest using **non-reasoning models** such as:  
 - `deepseek-coder-v2:16b`  
