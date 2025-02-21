@@ -1,7 +1,6 @@
 # DeepShell
 
 ## Purpose
-
 DeepShell was initially inspired by the lack of support for DeepSeek models in [Shell_GPT](https://github.com/TheR1D/shell_gpt). Over time, it evolved into something more than just a command-line productivity tool.  
 
 ### Why DeepSeek?  
@@ -20,18 +19,17 @@ In this mode, users can interact with an LLM. DeepShell supports reading files a
 - `open /file_path`  
 - `open this folder`  
 
-If a folder is opened, DeepShell will read **every possible file** and pass its contents to the LLM, appending the user's prompt with `"and"`.
+If a folder is opened, DeepShell will read **every possible file** and pass its contents to the LLM, appending the user's prompt with "and".  
 
 #### Example:  
-Prompt:  
+**Prompt:**  
 `open LICENSE and translate it to Chinese`  
 
 DeepShell will process:  
 `File content: <LICENSE content>, User prompt: translate it to Chinese`  
 
 #### Session History:  
-- DeepShell retains session history, resubmitting the entire conversation to the server with each request.  
-- This means responses **may take longer over time**.  
+- DeepShell uses embedding to manage history and maintain context awareness. If a file or folder is opened, it will store a link to it for the duration of the session. Ensure specific prompts mention file names for accurate retrieval.   
 - By default, **"thoughts" are filtered out**, causing a slight delay in rendering.  
 
 ---
@@ -43,12 +41,12 @@ DeepShell will process:
 ---
 
 ### **Shell Mode**  
-This mode runs **two clients**:  
+This mode has:  
 1. **Command Generator** – Suggests shell commands based on the prompt.  
 2. **Output Analyzer** – Processes and explains terminal output.  
 
 #### Example:  
-User prompt:  
+**User Prompt:**  
 `update system packages`  
 
 **Process:**  
@@ -64,12 +62,10 @@ This cycle **repeats** until the user quits.
 #### Manual Execution  
 Users can **bypass** the command generator by **starting a prompt with `!`**.  
 
-Example:  
+**Example:**  
 `!sudo ufw status`  
 
 In **chat mode**, users can also ask questions about command results.  
-
-> **Note:** In shell mode, history for both clients is **disabled** to prevent LLM confusion.  
 
 ---
 
@@ -87,7 +83,7 @@ DeepShell **supports piping** both input and output.
 However, when **piping data in**, **TUI input is disabled**.  
 To work around this, execute commands **within chat mode** using the `!` prefix.  
 
-Example:  
+**Example:**  
 `!cat file.txt`  
 
 Then, ask follow-up questions about the result.  
@@ -101,8 +97,9 @@ We strongly recommend paying close attention to the `config/settings.py` file, a
 
 For **Shell Mode** and potentially **Code Mode**, we suggest using **non-reasoning models** such as:  
 - `deepseek-coder-v2:16b`  
-
 These models provide **faster response times**, making them ideal for command generation and code completion.  
+- For history embedding, we recommend `nomic-embed-text:latest`.  
+- Optionally, DeepShell can read images (enable in `settings.py`). The recommended model is `llama3.2-vision:11b`.  
 
 ---
 
@@ -111,4 +108,4 @@ DeepShell is in **early development**, but we strive to keep each commit stable.
 
 - **Code contributions, suggestions, and bug reports are welcome.**  
 - Core functionality will always be **free and open-source** under the **GPL-3.0 License**.  
-- **Future plans** include premium features and enterprise solutions—stay tuned!
+- **Future plans** include premium features and enterprise solutions—stay tuned!  
