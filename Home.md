@@ -34,7 +34,7 @@ DeepShell will process:
 
 #### Mode overrride:
 
-- One can change mode for the prompt while staying in a default mode, in order to chat about the produced output.
+**One can change mode for the prompt while staying in a default mode, in order to chat about the produced output.**
 
 In default mode type:
 
@@ -42,13 +42,13 @@ In default mode type:
 
 To trigger shell generator and execute command.
 
-- Or use bypass to execute command directly:
+**Or use bypass to execute command directly:**
 
 `!sudo dmesg | tail -n 20`
 
 After that one can prompt chatbot about the output.
 
-- Additionally one can use:
+**Additionally one can use:**
 
 `@code` override to generate code snippets without leaving default mode.
 
