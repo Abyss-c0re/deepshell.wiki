@@ -32,6 +32,26 @@ DeepShell will process:
 - DeepShell uses embedding to manage history and maintain context awareness. If a file or folder is opened, it will store a link to it for the duration of the session. Ensure specific prompts mention file names for accurate retrieval.   
 - By default, **"thoughts" are filtered out**, causing a slight delay in rendering.  
 
+#### Mode overrride:
+
+- One can change mode for the prompt while staying in a default mode, in order to chat about the produced output.
+
+In default mode type:
+
+`@shell last 20 messages from kernel log`
+
+To trigger shell generator and execute command.
+
+- Or use bypass to execute command directly:
+
+`!sudo dmesg | tail -n 20`
+
+After that one can prompt chatbot about the output.
+
+- Additionally one can use:
+
+`@code` override to generate code snippets without leaving default mode.
+
 ---
 
 ### **Code Mode**  
