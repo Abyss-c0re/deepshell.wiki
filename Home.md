@@ -119,7 +119,7 @@ For **Shell Mode** and potentially **Code Mode**, we suggest using **non-reasoni
 - `deepseek-coder-v2:16b`  
 These models provide **faster response times**, making them ideal for command generation and code completion.  
 - For history embedding, we recommend `nomic-embed-text:latest`.  
-- Optionally, DeepShell can read images (enable in `settings.py`). The recommended model is `llama3.2-vision:11b`.  
+- Optionally, DeepShell can read images (enable in `settings.py`). The recommended model is `llava:13b`.  
 
 ---
 
