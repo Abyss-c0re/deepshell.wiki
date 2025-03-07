@@ -128,4 +128,4 @@ DeepShell is in **early development**, but we strive to keep each commit stable.
 
 - **Code contributions, suggestions, and bug reports are welcome.**  
 - Core functionality will always be **free and open-source** under the **GPL-3.0 License**.  
-- **Future plans** include premium features and enterprise solutions—stay tuned!  
+ 
