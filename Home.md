@@ -137,7 +137,7 @@ DeepSeek performs best when using different models for different tasks.
  
 Keep in mind that if _thinking_ is disabled and user is running a _reasoning model_, there will be a delay in response, as DeepShell will wait for the </think> tag to begin rendering actual response.
 
-However one is not restricted to use only deepseek models, as long as model is capable of producing required output, while **default model** can be pretty much anything. 
+However one is not restricted to use only deepseek models, as long as model is capable of producing required output. 
 
 - For **SHELL** we suggest using **non-reasoning models** such as:  
 `deepseek-coder-v2:16b` or `granite3.2:8b` 
