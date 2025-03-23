@@ -110,16 +110,44 @@ Then, ask follow-up questions about the result.
 
 ---
 
-## **Settings Recommendations**  
-DeepSeek performs best when working with different models for different tasks.  
+## **Configuration**
 
-We strongly recommend paying close attention to the `config/settings.py` file, as it plays a crucial role in DeepShell's performance.  
+**Make sure Ollama is installed.**
 
-For **Shell Mode** and potentially **Code Mode**, we suggest using **non-reasoning models** such as:  
-- `deepseek-coder-v2:16b`  
-These models provide **faster response times**, making them ideal for command generation and code completion.  
-- For history embedding, we recommend `nomic-embed-text:latest`.  
-- Optionally, DeepShell can read images (enable in `settings.py`). The recommended model is `llava:13b`.  
+```sh
+curl -fsSL https://ollama.com/install.sh | sh
+```
+
+If Ollama is running on the same machine as DeepShell, the models from `config/settings.py` will be installed automatically.
+
+If not planning to use vision model, empty the `VISION_MODEL = ""` string, to avoid downloading.
+
+If not, make sure host is properly configured and accessible:
+ 🔗 [Ollama documentation](https://github.com/ollama/ollama/blob/main/docs/faq.md#how-do-i-configure-ollama-server)
+
+Then install all the unique models located at `config/settings.py` manually:
+
+```sh
+ollama pull deepseek-r1:8b
+...
+ollama pull nomic-embed-text:latest
+ollama serve 
+```
+
+## **Settings recommendations** 
+ 
+DeepSeek performs best when using different models for different tasks.
+ 
+Keep in mind that if _thinking_ is disabled and user is running a _reasoning model_, there will be a delay in response, as DeepShell will wait for the </think> tag to begin rendering actual response.
+
+However one is not restricted to use only deepseek models, as long as model is capable of producing required output, while **default model** can be pretty much anything. 
+
+- For **SHELL** we suggest using **non-reasoning models** such as:  
+`deepseek-coder-v2:16b` or `granite3.2:8b` 
+- For **EMBEDDING**, we recommend `nomic-embed-text:latest`. 
+- For **HELPER** we need something light that is capable of producing json output. For example `deepseek-r1:1.5` or `granite3.2:2b`
+- **SYSTEM** model will be used for function calling (Currently in development). Our recommendation: `granite3.2:8b`
+- Optionally, DeepShell can read images (set `PROCESS_IMAGES=True` in `settings.py`). The recommended models are `minicpm-v:8b` or `llava:13b`.  
 
 ---
 
