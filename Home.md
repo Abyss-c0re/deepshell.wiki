@@ -126,11 +126,13 @@ If not planning to use vision model, empty the `VISION_MODEL = ""` string, to av
 
 ### Remote setup:
 
-**Make sure host is properly configured and accessible:**
+- Change **DEFAULT_HOST** variable at `config/settings.py`
+
+- Make sure host is properly configured and accessible:
  
 🔗 [Ollama documentation](https://github.com/ollama/ollama/blob/main/docs/faq.md#how-do-i-configure-ollama-server)
 
-**Then install all the unique models located at `config/settings.py` manually:**
+- Then install all the unique models located at `config/settings.py` manually:
 
 ```sh
 ollama pull deepseek-r1:8b
