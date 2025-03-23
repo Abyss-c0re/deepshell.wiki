@@ -104,7 +104,7 @@ Then, ask follow-up questions about the result.
 
 ## **Configuration**
 
-### Local:
+### Local setup:
 
 **Make sure Ollama is installed.**
 
@@ -116,7 +116,7 @@ If Ollama is running on the same machine as DeepShell, the models from `config/s
 
 If not planning to use vision model, empty the `VISION_MODEL = ""` string, to avoid downloading.
 
-### Remote setup:
+### Remote host setup:
 
 - Change **DEFAULT_HOST** variable at `config/settings.py`
 
