@@ -90,7 +90,7 @@ In **chat mode**, users can also ask questions about command results.
 ---
 
 ### **TUI (Text User Interface)**  
-DeepShell relies on [Textual](https://github.com/Textualize/textual/tree/main/examples) for its interface.  
+DeepShell relies on [Textual](https://github.com/Textualize/textual) for its interface.  
 
 - **Copying Output:** Hold the **Shift** key.  
 - **Exiting:** Type `exit` or press **Ctrl + C**.  
