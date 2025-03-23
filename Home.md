@@ -4,8 +4,6 @@ DeepShell was initially inspired by the lack of support for Ollama in [Shell_GPT
 
 With ability to self-host models such as **DeepSeek-R1** we are making significant step toward **privacy-oriented AI assistants**.  
 
----
-
 ## Capabilities
 
 ### **Chat Mode**  
