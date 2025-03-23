@@ -1,14 +1,8 @@
 # DeepShell
 
-## Purpose
-DeepShell was initially inspired by the lack of support for DeepSeek models in [Shell_GPT](https://github.com/TheR1D/shell_gpt). Over time, it evolved into something more than just a command-line productivity tool.  
+DeepShell was initially inspired by the lack of support for Ollama in [Shell_GPT](https://github.com/TheR1D/shell_gpt). Over time, it evolved into something more than just a command-line productivity tool.  
 
-### Why DeepSeek?  
-With the latest **DeepSeek-R1**, despite security concerns over its ability to generate potentially malicious responses, it remains a highly capable model that can run on consumer-grade hardware. This is a significant step toward **privacy-oriented AI assistants**.  
-
-Do we really want to upload our entire hard drive's content just to train proprietary LLMs?  
-
-As for security concerns—should we ban books too? An LLM is essentially a massive database that retrieves text based on user prompts.  
+With ability to self-host models such as **DeepSeek-R1** we are making significant step toward **privacy-oriented AI assistants**.  
 
 ---
 
@@ -30,9 +24,9 @@ DeepShell will process:
 
 #### Session History:  
 - DeepShell uses embedding to manage history and maintain context awareness. If a file or folder is opened, it will store a link to it for the duration of the session. Ensure specific prompts mention file names for accurate retrieval.   
-- By default, **"thoughts" are filtered out**, causing a slight delay in rendering.  
+- By default, **"thoughts" are filtered out**, causing a slight delay in rendering (Only relevant for deepseek models).  
 
-#### Mode overrride:
+#### Mode override:
 
 **One can change mode for the prompt while staying in a default mode, in order to chat about the produced output.**
 
