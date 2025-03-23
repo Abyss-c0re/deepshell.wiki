@@ -127,7 +127,8 @@ If not planning to use vision model, empty the `VISION_MODEL = ""` string, to av
 ### Remote setup:
 
 **Make sure host is properly configured and accessible:**
- 🔗 [Ollama documentation](https://github.com/ollama/ollama/blob/main/docs/faq.md#how-do-i-configure-ollama-server)
+ 
+🔗 [Ollama documentation](https://github.com/ollama/ollama/blob/main/docs/faq.md#how-do-i-configure-ollama-server)
 
 **Then install all the unique models located at `config/settings.py` manually:**
 
