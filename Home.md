@@ -128,9 +128,7 @@ If not planning to use vision model, empty the `VISION_MODEL = ""` string, to av
 
 - Change **DEFAULT_HOST** variable at `config/settings.py`
 
-- Make sure host is properly configured and accessible:
- 
-🔗 [Ollama documentation](https://github.com/ollama/ollama/blob/main/docs/faq.md#how-do-i-configure-ollama-server)
+- Make sure host is properly configured and accessible. Refer to [Ollama documentation](https://github.com/ollama/ollama/blob/main/docs/faq.md#how-do-i-configure-ollama-server)
 
 - Then install all the unique models located at `config/settings.py` manually:
 
