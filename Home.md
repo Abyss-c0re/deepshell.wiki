@@ -112,6 +112,8 @@ Then, ask follow-up questions about the result.
 
 ## **Configuration**
 
+### Local:
+
 **Make sure Ollama is installed.**
 
 ```sh
@@ -122,10 +124,12 @@ If Ollama is running on the same machine as DeepShell, the models from `config/s
 
 If not planning to use vision model, empty the `VISION_MODEL = ""` string, to avoid downloading.
 
-If not, make sure host is properly configured and accessible:
+### Remote setup:
+
+**Make sure host is properly configured and accessible:**
  🔗 [Ollama documentation](https://github.com/ollama/ollama/blob/main/docs/faq.md#how-do-i-configure-ollama-server)
 
-Then install all the unique models located at `config/settings.py` manually:
+**Then install all the unique models located at `config/settings.py` manually:**
 
 ```sh
 ollama pull deepseek-r1:8b
